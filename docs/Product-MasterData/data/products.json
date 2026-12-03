@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T09:34:48.626601+08:00",
+  "generated_at": "2026-12-03T09:34:51.636080+08:00",
   "masterdata_file": "MasterData_1102.xlsx",
   "pm_mapping_file": "PM_mapping_with AOP_20261101.xlsx",
-  "approbation_file": "Signify_Approbation-Check_20261115.xlsx",
+  "approbation_file": "Signify_Approbation-Check_20261129.xlsx",
   "orderbook_file": "Orderbook_20261008.xlsx",
   "bsmi_files": {
     "CI3A0065883974": "1cdi0d0a6azXrAcncqOZjdKNDR9ZtvFMB",
@@ -79611,9 +79611,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884443_1170124",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -105765,9 +105765,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884465_1170209",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -170853,9 +170853,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884443_1170124",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -175245,9 +175245,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884443_1170124; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884443_1170124",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -417507,9 +417507,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884465_1170209",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -564819,8 +564819,8 @@
       "cag": "701101",
       "cag_name": "Bulbs Premium Features Plastic",
       "portfolio": "Bulbs",
-      "bsmi": "CI3A3065886645_1160130",
-      "bsmi_material": "CI3A3065886645_1160130",
+      "bsmi": "CI3A3065886645_1190130",
+      "bsmi_material": "CI3A3065886645_1190130",
       "bsmi_description": "",
       "qty_box_pc": "4"
     },
@@ -765969,9 +765969,9 @@
       "cag": "128301",
       "cag_name": "B-Brand TLED",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1160128",
+      "bsmi": "CI3A1065884465_1170209; CI3A3065886656_1190128",
       "bsmi_material": "CI3A1065884465_1170209",
-      "bsmi_description": "CI3A3065886656_1160128",
+      "bsmi_description": "CI3A3065886656_1190128",
       "qty_box_pc": "20"
     },
     {
