@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T09:35:02.761495+08:00",
+  "generated_at": "2026-12-24T09:34:57.237259+08:00",
   "masterdata_file": "MasterData_1203.xlsx",
   "pm_mapping_file": "PM_mapping_with AOP_20261201.xlsx",
-  "approbation_file": "Signify_Approbation-Check_20261129.xlsx",
+  "approbation_file": "Signify_Approbation-Check_20261220.xlsx",
   "orderbook_file": "Orderbook_20261201.xlsx",
   "bsmi_files": {
     "CI3A0065883974": "1cdi0d0a6azXrAcncqOZjdKNDR9ZtvFMB",
@@ -26367,8 +26367,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "3"
     },
@@ -66399,9 +66399,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -85407,9 +85407,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -93957,9 +93957,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885987_1170928",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -112551,9 +112551,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -120435,9 +120435,9 @@
       "cag": "313837",
       "cag_name": "GP Panel RC160",
       "portfolio": "Panel",
-      "bsmi": "",
+      "bsmi": "CI3A3065887038_1161003",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A3065887038_1161003",
       "qty_box_pc": "4"
     },
     {
@@ -127185,9 +127185,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -139641,8 +139641,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -145905,9 +145905,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -154689,8 +154689,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "3"
     },
@@ -158055,8 +158055,8 @@
       "cag": "920301",
       "cag_name": "Essential (BR)",
       "portfolio": "Others",
-      "bsmi": "CI3A9065883911_1151221",
-      "bsmi_material": "CI3A9065883911_1151221",
+      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi_material": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "bsmi_description": "",
       "qty_box_pc": "1"
     },
@@ -159279,9 +159279,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -164193,9 +164193,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -177027,8 +177027,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -182427,9 +182427,9 @@
       "cag": "903814",
       "cag_name": "T8 DE SO-2ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885998_1171002",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -193533,9 +193533,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -203163,8 +203163,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A3065886941_1160818",
-      "bsmi_material": "CI3A3065886941_1160818",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -204459,9 +204459,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -216519,9 +216519,9 @@
       "cag": "921101",
       "cag_name": "Consumer Other",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221",
+      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221",
+      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -222225,9 +222225,9 @@
       "cag": "276751",
       "cag_name": "Lux space G5",
       "portfolio": "R&H",
-      "bsmi": "",
+      "bsmi": "CI3A4065887272_1170204",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A4065887272_1170204",
       "qty_box_pc": "1"
     },
     {
@@ -224853,9 +224853,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -256227,8 +256227,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "3"
     },
@@ -268053,8 +268053,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A3065886941_1160818",
-      "bsmi_material": "CI3A3065886941_1160818",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -270483,9 +270483,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -274497,9 +274497,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -277431,9 +277431,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -292245,8 +292245,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -317049,9 +317049,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -317805,9 +317805,9 @@
       "cag": "903814",
       "cag_name": "T8 DE SO-2ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885998_1171002",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -344913,9 +344913,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -345525,9 +345525,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885987_1170928",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -346209,9 +346209,9 @@
       "cag": "920602",
       "cag_name": "Pendant Original Consumer",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221",
+      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221",
+      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -348081,9 +348081,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -364425,9 +364425,9 @@
       "cag": "313837",
       "cag_name": "GP Panel RC160",
       "portfolio": "Panel",
-      "bsmi": "",
+      "bsmi": "CI3A3065887038_1161003",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A3065887038_1161003",
       "qty_box_pc": "2"
     },
     {
@@ -379185,9 +379185,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A3065886667_1160128",
+      "bsmi": "CI3A3065886667_1190128",
       "bsmi_material": "",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -383541,9 +383541,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885987_1170928; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885987_1170928",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -392559,8 +392559,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A3065886941_1160818",
-      "bsmi_material": "CI3A3065886941_1160818",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -439503,8 +439503,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A3065886941_1160818",
-      "bsmi_material": "CI3A3065886941_1160818",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -443103,9 +443103,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A3065886667_1160128",
+      "bsmi": "CI3A3065886667_1190128",
       "bsmi_material": "",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -491721,8 +491721,8 @@
       "cag": "967606",
       "cag_name": "Pendant Jewel",
       "portfolio": "Others",
-      "bsmi": "CI3A9065883911_1151221",
-      "bsmi_material": "CI3A9065883911_1151221",
+      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi_material": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "bsmi_description": "",
       "qty_box_pc": "1"
     },
@@ -497607,8 +497607,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "3"
     },
@@ -558465,9 +558465,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -578211,9 +578211,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -585951,9 +585951,9 @@
       "cag": "920904",
       "cag_name": "Table lamp Voila Consumer",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221",
+      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221",
+      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -642885,9 +642885,9 @@
       "cag": "903815",
       "cag_name": "T8 DE SO-4ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A3065886667_1160128",
+      "bsmi": "CI3A3065886667_1190128",
       "bsmi_material": "",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -649113,9 +649113,9 @@
       "cag": "903814",
       "cag_name": "T8 DE SO-2ft Entry",
       "portfolio": "TLED",
-      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1160128",
+      "bsmi": "CI3A1065885998_1171002; CI3A3065886667_1190128",
       "bsmi_material": "CI3A1065885998_1171002",
-      "bsmi_description": "CI3A3065886667_1160128",
+      "bsmi_description": "CI3A3065886667_1190128",
       "qty_box_pc": "20"
     },
     {
@@ -654549,9 +654549,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -667959,8 +667959,8 @@
       "cag": "923108",
       "cag_name": "AIO Pyxis",
       "portfolio": "Ceiling-GFL",
-      "bsmi": "CI3A4065887600_1171124",
-      "bsmi_material": "CI3A4065887600_1171124",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "5"
     },
@@ -752253,9 +752253,9 @@
       "cag": "314503",
       "cag_name": "GP Waterproof G3",
       "portfolio": "Waterproof",
-      "bsmi": "",
+      "bsmi": "CI3A5065887888_1181203",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A5065887888_1181203",
       "qty_box_pc": "9"
     },
     {
@@ -769785,9 +769785,9 @@
       "cag": "313813",
       "cag_name": "GP troffer RC100",
       "portfolio": "Panel",
-      "bsmi": "",
+      "bsmi": "CI3A3065886838_1160524",
       "bsmi_material": "",
-      "bsmi_description": "",
+      "bsmi_description": "CI3A3065886838_1160524",
       "qty_box_pc": "2"
     },
     {
