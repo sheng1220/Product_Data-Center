@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T09:34:57.237259+08:00",
+  "generated_at": "2026-12-28T09:34:53.463189+08:00",
   "masterdata_file": "MasterData_1203.xlsx",
   "pm_mapping_file": "PM_mapping_with AOP_20261201.xlsx",
-  "approbation_file": "Signify_Approbation-Check_20261220.xlsx",
+  "approbation_file": "Signify_Approbation-Check_20261227.xlsx",
   "orderbook_file": "Orderbook_20261201.xlsx",
   "bsmi_files": {
     "CI3A0065883974": "1cdi0d0a6azXrAcncqOZjdKNDR9ZtvFMB",
@@ -106,8 +106,7 @@
     "CI3A5065887800": "1JAGY59KVphgrBqFb70ymq4duNTpKbyQg",
     "CI3A5065887855": "1G3BhlT0UnkuCNKCQfN7JWF2o2_Oxtkct",
     "CI3A5065887866": "1RXsDGQwAqJIQ80WC60JieVghtblvFnnF",
-    "CI3A5065887877": "19TyT06UvohiEaQlnchX9kRWf49rkVEWW",
-    "CI3A9065883911": "1NtVtTnJeHHmDtLFCm4JpTVUztW6fSL8p"
+    "CI3A5065887877": "19TyT06UvohiEaQlnchX9kRWf49rkVEWW"
   },
   "products": [
     {
@@ -3363,9 +3362,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -26007,9 +26006,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -83391,9 +83390,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -101247,9 +101246,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -150477,9 +150476,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -158055,8 +158054,8 @@
       "cag": "920301",
       "cag_name": "Essential (BR)",
       "portfolio": "Others",
-      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
-      "bsmi_material": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi": "CI3A5065887899_1181221",
+      "bsmi_material": "CI3A5065887899_1181221",
       "bsmi_description": "",
       "qty_box_pc": "1"
     },
@@ -163779,9 +163778,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -190491,9 +190490,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -216519,9 +216518,9 @@
       "cag": "921101",
       "cag_name": "Consumer Other",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi": "CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi_description": "CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -228903,9 +228902,9 @@
       "cag": "313243",
       "cag_name": "GP Highbay Elite G2 UE",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -251079,9 +251078,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -280437,9 +280436,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -292281,9 +292280,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -333285,9 +333284,9 @@
       "cag": "313243",
       "cag_name": "GP Highbay Elite G2 UE",
       "portfolio": "HighBay",
-      "bsmi": "CI3A4065887291_1170424; CI3A9065883842_1151223",
+      "bsmi": "CI3A4065887291_1170424; CI3A5065887913_1181223",
       "bsmi_material": "CI3A4065887291_1170424",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -346209,9 +346208,9 @@
       "cag": "920602",
       "cag_name": "Pendant Original Consumer",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi": "CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi_description": "CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -378069,8 +378068,8 @@
       "cag": "313243",
       "cag_name": "GP Highbay Elite G2 UE",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223; CI3A4065887291_1170424",
-      "bsmi_material": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223; CI3A4065887291_1170424",
+      "bsmi_material": "CI3A5065887913_1181223",
       "bsmi_description": "CI3A4065887291_1170424",
       "qty_box_pc": "1"
     },
@@ -391227,9 +391226,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -428199,9 +428198,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -453885,9 +453884,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -473865,9 +473864,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -490353,9 +490352,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -491721,8 +491720,8 @@
       "cag": "967606",
       "cag_name": "Pendant Jewel",
       "portfolio": "Others",
-      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
-      "bsmi_material": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi": "CI3A5065887899_1181221",
+      "bsmi_material": "CI3A5065887899_1181221",
       "bsmi_description": "",
       "qty_box_pc": "1"
     },
@@ -570381,9 +570380,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -585951,9 +585950,9 @@
       "cag": "920904",
       "cag_name": "Table lamp Voila Consumer",
       "portfolio": "None",
-      "bsmi": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi": "CI3A5065887899_1181221",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883911_1151221/CI3A5065887899_1181221",
+      "bsmi_description": "CI3A5065887899_1181221",
       "qty_box_pc": "1"
     },
     {
@@ -587193,9 +587192,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -589749,9 +589748,9 @@
       "cag": "130301",
       "cag_name": "T5 HE Mains 2ft Core",
       "portfolio": "Prof. Led",
-      "bsmi": "CI3A2065886536_1151225; CI3A2065886536_1151225",
-      "bsmi_material": "CI3A2065886536_1151225",
-      "bsmi_description": "CI3A2065886536_1151225",
+      "bsmi": "",
+      "bsmi_material": "",
+      "bsmi_description": "",
       "qty_box_pc": "20"
     },
     {
@@ -615561,9 +615560,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -617487,8 +617486,8 @@
       "cag": "313243",
       "cag_name": "GP Highbay Elite G2 UE",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223; CI3A4065887291_1170424",
-      "bsmi_material": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223; CI3A4065887291_1170424",
+      "bsmi_material": "CI3A5065887913_1181223",
       "bsmi_description": "CI3A4065887291_1170424",
       "qty_box_pc": "1"
     },
@@ -646449,9 +646448,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -667761,9 +667760,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -700863,9 +700862,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -707397,9 +707396,9 @@
       "cag": "313243",
       "cag_name": "GP Highbay Elite G2 UE",
       "portfolio": "HighBay",
-      "bsmi": "CI3A4065887291_1170424; CI3A9065883842_1151223",
+      "bsmi": "CI3A4065887291_1170424; CI3A5065887913_1181223",
       "bsmi_material": "CI3A4065887291_1170424",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
@@ -711465,8 +711464,8 @@
       "cag": "130301",
       "cag_name": "T5 HE Mains 2ft Core",
       "portfolio": "Prof. Led",
-      "bsmi": "CI3A2065886536_1151225",
-      "bsmi_material": "CI3A2065886536_1151225",
+      "bsmi": "",
+      "bsmi_material": "",
       "bsmi_description": "",
       "qty_box_pc": "20"
     },
@@ -712257,9 +712256,9 @@
       "cag": "130301",
       "cag_name": "T5 HE Mains 2ft Core",
       "portfolio": "Prof. Led",
-      "bsmi": "CI3A2065886536_1151225; CI3A2065886536_1151225",
-      "bsmi_material": "CI3A2065886536_1151225",
-      "bsmi_description": "CI3A2065886536_1151225",
+      "bsmi": "",
+      "bsmi_material": "",
+      "bsmi_description": "",
       "qty_box_pc": "20"
     },
     {
@@ -782151,9 +782150,9 @@
       "cag": "313220",
       "cag_name": "GP Highbay Elite",
       "portfolio": "HighBay",
-      "bsmi": "CI3A9065883842_1151223",
+      "bsmi": "CI3A5065887913_1181223",
       "bsmi_material": "",
-      "bsmi_description": "CI3A9065883842_1151223",
+      "bsmi_description": "CI3A5065887913_1181223",
       "qty_box_pc": "1"
     },
     {
